@@ -1,0 +1,6 @@
+{
+  "name": "OLIVERPA SaaS ERP",
+  "description": "Nexvision OLIVERPA — Plateforme ERP oléicole multi-tenant : réception olives, trituration, cuves, ventes, achats, finances et paie.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
